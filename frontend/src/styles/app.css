@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #1e293b;
+  color: white;
+}
+
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.sidebar {
+  background-color: #111827;
+}
+
+.panel-title {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #60a5fa;
+}
+
+.history-item {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.history-item:hover {
+  background-color: #334155;
+}
+
+.compare-result {
+  background-color: #0f172a;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 15px;
+}
